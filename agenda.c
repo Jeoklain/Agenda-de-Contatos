@@ -3,8 +3,26 @@
 #define MAX 100
 
 // Funcoes
+void copiar(char destino[], char origem[]) {
+	int i;
+	for (i = 0; origem[i] != '\0'; i++) {
+		destino[i] = origem[i];
+	}
+	destino[i] = '\0';
+}
+
 int cadastrar(char Nomes[][50], char Telefones[][20], int total) {
 	printf("Cadastrar Contato \n");
+	if (total >= MAX) {
+		printf("Agenda cheia \n");
+	} else {
+		printf("Nome: ");
+		scanf(" %49[^\n]", Nomes[total]);
+		printf("Telefone: ");
+		scanf(" %19[^\n]", Telefones[total]);
+		total++;
+		printf("Contato cadastrado! \n");
+	}
 	return total;
 }
 
@@ -13,7 +31,16 @@ void consultar(char Nomes[][50], char Telefones[][20], int total) {
 }
 
 void listar(char Nomes[][50], char Telefones[][20], int total) {
+	int i;
+
 	printf("Listar Contatos \n");
+	if (total == 0) {
+		printf("Agenda vazia \n");
+	} else {
+		for (i = 0; i < total; i++) {
+			printf("Nome: %s, Telefone: %s \n", Nomes[i], Telefones[i]);
+		}
+	}
 }
 
 int excluir(char Nomes[][50], char Telefones[][20], int total) {
