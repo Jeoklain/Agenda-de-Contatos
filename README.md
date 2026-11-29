@@ -133,9 +133,6 @@ A base vale 7,0 e os bônus completam até 3,0. Só conta o bônus que a equipe 
 | Alteração de contatos (opção 5 do menu) | até 1,0 | João Alexandre | ✅ |
 | Pesquisa parcial pelo nome (opção 6 do menu, com `strstr`) | até 0,5 | João Alexandre | ✅ |
 | Melhorias visuais portáveis com ANSI (tela limpa, moldura, cor) | até 1,0 | João Alexandre | ✅ |
-| Ordenação alfabética dos contatos | até 1,0 | João Alexandre | ⬜ |
-| Uso de `typedef struct` | até 1,0 | João Alexandre | ⬜ |
-| Gravação e leitura em arquivo | até 2,0 | João Alexandre | ⬜ |
 
 Os quatro primeiros já estão feitos e somam 3,0, o que, com a base completa, dá o teto de 10,0. Os outros servem de margem, caso algum bônus não seja aceito, mas só valem a pena se a equipe souber explicar.
 
